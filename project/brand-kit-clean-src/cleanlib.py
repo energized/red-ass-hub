@@ -39,6 +39,6 @@ def frame(w,h,inner,m=None,top=True,bottom=True,brand_size=None):
     """Clean grid: header (ace+wordmark | 18+ chip) and footer (url | tagline)."""
     m=m or round(w*0.075); s=brand_size or round(w*0.036)
     hd=f'<div style="position:absolute;left:{m}px;right:{m}px;top:{m}px;display:flex;justify-content:space-between;align-items:center"><div style="display:flex;align-items:center;gap:{s*.45}px">{ace(s*1.5)}{wm(s)}</div><span class="chip" style="font-size:{s*.42}px;padding:{s*.18}px {s*.5}px">Adults 18+</span></div>' if top else ''
-    ft=f'<div style="position:absolute;left:{m}px;right:{m}px;bottom:{m}px"><div class="rule" style="margin-bottom:{s*.6}px"></div><div style="display:flex;justify-content:space-between;font-size:{s*.5}px" class="lbl mute"><span>redass.net</span><span>Draw. Burn. Repeat.</span></div></div>' if bottom else ''
+    ft=f'<div style="position:absolute;left:{m}px;right:{m}px;bottom:{m}px"><div class="rule" style="margin-bottom:{s*.6}px"></div><div style="display:flex;justify-content:space-between;font-size:{s*.5}px" class="lbl mute"><span>redass.flowstate13.com</span><span>Draw. Burn. Repeat.</span></div></div>' if bottom else ''
     return hd+inner+ft
 

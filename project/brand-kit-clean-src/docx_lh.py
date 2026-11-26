@@ -16,7 +16,7 @@ h=s.header; t=h.add_table(rows=1,cols=2,width=Inches(6.7)); t.alignment=WD_TABLE
 c0,c1=t.rows[0].cells; c0.width=Inches(3.7); c1.width=Inches(3.0)
 c0.paragraphs[0].add_run().add_picture(LOGO,height=Inches(0.75))
 p=c1.paragraphs[0]; p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
-for i,line in enumerate(['www.redass.net','news.redass.net','discord.gg/gH577r59C8']):
+for i,line in enumerate(['redass.flowstate13.com','news.redass.net','discord.gg/gH577r59C8']):
     r=p.add_run(line+('\n' if i<2 else '')); r.font.size=Pt(9); r.font.color.rgb=RGBColor(0x56,0x60,0x70)
 h.paragraphs[0].text=''
 # red rule under header

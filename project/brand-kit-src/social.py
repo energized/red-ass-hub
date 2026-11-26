@@ -53,7 +53,7 @@ def fan(x,y,h,ids=('galaxy','volcano','pizza'),spread=14,gap=None,center_ace=Tru
             out.append(f'<img src="{BACKS}{it}.webp" style="left:{dx}px;top:{dy}px;height:{h}px;width:{w}px;transform:rotate({a}deg);z-index:{i}">')
     return f'<div class="fan" style="left:{x-w/2}px;top:{y}px">{"".join(out)}</div>'
 def foot(bottom,size,extra=''):
-    return f'<div class="foot" style="bottom:{bottom}px;font-size:{size}px;{extra}"><span>redass.net</span><span class="ember">&#9679;</span><span>Adults 18+</span></div>'
+    return f'<div class="foot" style="bottom:{bottom}px;font-size:{size}px;{extra}"><span>redass.flowstate13.com</span><span class="ember">&#9679;</span><span>Adults 18+</span></div>'
 
 def _main():
     C='display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center'
@@ -71,7 +71,7 @@ def _main():
           <div>{wm(s*0.36)}{tag(s*0.115,f"margin-top:{s*0.04}px")}</div></div>
           <div style="text-align:right">
             <div class="d" style="font-size:{s*0.13}px;font-weight:600;white-space:nowrap">The card game where<br>your friends are <span class="ember">the enemy.</span></div>
-            <div class="pill" style="font-size:{s*0.075}px;padding:{s*0.02}px {s*0.06}px;margin-top:{s*0.07}px">Play free at redass.net &nbsp;&#9654;</div>
+            <div class="pill" style="font-size:{s*0.075}px;padding:{s*0.02}px {s*0.06}px;margin-top:{s*0.07}px">Play free at redass.flowstate13.com &nbsp;&#9654;</div>
             <div class="muted" style="font-size:{s*0.06}px;margin-top:{s*0.05}px;font-family:Oswald;letter-spacing:.12em">ADULTS 18+</div>
           </div></div>'''
         page(name,w,h,body,cls=cls,sub=sub)
@@ -85,7 +85,7 @@ def _main():
     page('link-preview-1200x630',1200,630,f'''<div style="position:absolute;left:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;width:560px">
      {wm(110)}{tag(40,"margin-top:18px")}
      <div style="font-size:30px;margin-top:34px;line-height:1.3">The card game where your friends are the enemy. Play free in your browser.</div>
-     <div class="muted" style="font-size:22px;margin-top:22px;font-family:Oswald;letter-spacing:.12em">REDASS.NET &nbsp;&middot;&nbsp; ADULTS 18+</div></div>
+     <div class="muted" style="font-size:22px;margin-top:22px;font-family:Oswald;letter-spacing:.12em">REDASS.FLOWSTATE13.COM &nbsp;&middot;&nbsp; ADULTS 18+</div></div>
      {fan(905,150,300,('galaxy','pizza'),spread=16)}''',sub='covers-and-banners')
 
     # ---- spicy quote posts (1080x1350) ----
@@ -125,7 +125,7 @@ def _main():
     page('story-play-now-1080x1920',1080,1920,f'''<div style="position:absolute;top:220px;left:0;right:0;text-align:center">{wm(150)}{tag(56,"margin-top:24px")}</div>
      {fan(540,640,520,('volcano','galaxy'),spread=15)}
      <div style="position:absolute;top:1330px;left:0;right:0;text-align:center"><div class="d" style="font-size:96px;font-weight:600">Your friends are<br><span class="ember">the enemy.</span></div>
-     <div class="pill" style="font-size:44px;padding:14px 46px;margin-top:50px">Play free &#9654; redass.net</div></div>{foot(120,32)}''',sub='stories-and-tiktok-covers')
+     <div class="pill" style="font-size:44px;padding:14px 46px;margin-top:50px">Play free &#9654; redass.flowstate13.com</div></div>{foot(120,32)}''',sub='stories-and-tiktok-covers')
     page('story-last-card-1080x1920',1080,1920,f'''<div style="position:absolute;top:200px;left:0;right:0;text-align:center">{wm(80)}</div>
      <div style="position:absolute;left:50%;top:420px;transform:translateX(-50%) rotate(-6deg)" class="card"><div style="width:600px;height:840px"></div>
      <div class="pip" style="left:40px;top:34px;font-size:110px">A</div><div class="pip" style="right:40px;bottom:34px;font-size:110px;transform:rotate(180deg)">A</div>

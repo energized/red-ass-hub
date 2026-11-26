@@ -36,7 +36,7 @@ shot=lambda src: f'<img class="shot" src="{src}">'
 def qr(px,pad=None):
     pad=pad or px*0.09
     return f'<div class="qrcard" style="padding:{pad}px"><img src="{QR}" style="width:{px}px;height:{px}px"></div>'
-HANDLES=[('Discord','discord.gg/gH577r59C8'),('Facebook','facebook.com/redassgame'),('YouTube','@RedAssGame'),('Play','redass.net')]
+HANDLES=[('Discord','discord.gg/gH577r59C8'),('Facebook','facebook.com/redassgame'),('YouTube','@RedAssGame'),('Play','redass.flowstate13.com')]
 def handles(px):
     return '<div class="handles" style="font-size:%dpx">'%px+''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in HANDLES)+'</div>'
 def out(name,w,h,body,cls=''):
@@ -64,7 +64,7 @@ out('03-phone-with-socials-1080x1350',1080,1350,frame(1080,1350,f'''
 out('04-website-on-phone-qr-1080x1080',1080,1080,frame(1080,1080,f'''
 {phone(600,190,700,shot(SITE_P))}
 <div style="position:absolute;left:81px;top:250px;width:470px"><div class="d" style="font-size:96px">No app.<br>No download.<br><span class="hl">Just play.</span></div>
-<div style="margin-top:44px;display:flex;align-items:center;gap:22px">{qr(150)}<div class="lbl mute" style="font-size:18px;line-height:1.6">Scan or visit<br><span style="color:{BONE}">redass.net</span></div></div></div>'''))
+<div style="margin-top:44px;display:flex;align-items:center;gap:22px">{qr(150)}<div class="lbl mute" style="font-size:18px;line-height:1.6">Scan or visit<br><span style="color:{BONE}">redass.flowstate13.com</span></div></div></div>'''))
 
 # 5. Square: devices, clean, no QR/links (pure brand)
 out('05-every-screen-1080x1080',1080,1080,frame(1080,1080,f'''
@@ -75,7 +75,7 @@ out('05-every-screen-1080x1080',1080,1080,frame(1080,1080,f'''
 out('06-story-phone-qr-1080x1920',1080,1920,frame(1080,1920,f'''
 <div style="position:absolute;left:81px;right:81px;top:230px"><div class="d" style="font-size:130px">Play on<br>your <span class="hl">phone.</span></div></div>
 {phone(320,560,900,shot(SITE_P))}
-<div style="position:absolute;left:0;right:0;top:1540px;display:flex;justify-content:center;align-items:center;gap:30px">{qr(180)}<div class="lbl mute" style="font-size:24px;line-height:1.6">Scan to play<br><span style="color:{BONE}">redass.net</span></div></div>''',brand_size=40))
+<div style="position:absolute;left:0;right:0;top:1540px;display:flex;justify-content:center;align-items:center;gap:30px">{qr(180)}<div class="lbl mute" style="font-size:24px;line-height:1.6">Scan to play<br><span style="color:{BONE}">redass.flowstate13.com</span></div></div>''',brand_size=40))
 
 # 7. Story: devices + socials
 out('07-story-all-devices-socials-1080x1920',1080,1920,frame(1080,1920,f'''
@@ -87,12 +87,12 @@ out('07-story-all-devices-socials-1080x1920',1080,1920,frame(1080,1920,f'''
 out('08-wide-play-anywhere-1920x1080',1920,1080,frame(1920,1080,f'''
 <div style="position:absolute;left:144px;top:250px;width:680px"><div class="d" style="font-size:112px">Play<br>anywhere.<br><span class="hl">Burn<br>everyone.</span></div></div>
 {laptop(860,310,760,shot(SITE_D))}{phone(780,470,420,shot(SITE_P))}
-<div style="position:absolute;left:144px;top:820px;display:flex;align-items:center;gap:22px">{qr(110)}<div class="lbl mute" style="font-size:20px;line-height:1.6">Scan to play<br><span style="color:#eef0f3">redass.net</span></div></div>''',brand_size=56))
+<div style="position:absolute;left:144px;top:820px;display:flex;align-items:center;gap:22px">{qr(110)}<div class="lbl mute" style="font-size:20px;line-height:1.6">Scan to play<br><span style="color:#eef0f3">redass.flowstate13.com</span></div></div>''',brand_size=56))
 
 # 9. Facebook cover version with devices (1640x624), safe centre
 out('09-facebook-cover-devices-1640x624',1640,624,f'''
 <div style="position:absolute;left:230px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center">
 <div>{wm(64)}</div><div class="d" style="font-size:78px;margin-top:26px">Play anywhere.<br><span class="hl">Burn everyone.</span></div>
-<div class="lbl mute" style="font-size:18px;margin-top:24px">Free in your browser &middot; redass.net &middot; Adults 18+</div></div>
+<div class="lbl mute" style="font-size:18px;margin-top:24px">Free in your browser &middot; redass.flowstate13.com &middot; Adults 18+</div></div>
 {laptop(960,150,420,shot(SITE_D))}{phone(890,230,300,shot(SITE_P))}''')
 print('ok')

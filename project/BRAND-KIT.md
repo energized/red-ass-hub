@@ -2,7 +2,7 @@
 
 ## NEWS FEED
 - Status as of 2026-10-12 (dated, old): version 1.114.0 was on staging. Current live game version is 1.124.4.
-- Feed URL: to be confirmed. The old address (https://www.redass.net/news.json) is unknown after the move. The game now lives at play.redass.net; redass.net is the new landing page.
+- Feed URL: https://redass.flowstate13.com/news.json (answered HTTP 200 on 2026-11-26). The game and its feed now live at redass.flowstate13.com; the old redass.net address is being retired.
 - Shape (newest first, up to 20): [{ "version": "1.113.0", "date": "2026-10-12", "title": "Captions for voice chat", "items": ["plain sentence", "plain sentence"] }]
 - Hand-written, player-facing wording only. `date` = day the version was built, not necessarily went live.
 - CORS: Access-Control-Allow-Origin: *. Cache-Control: public, max-age=300. GET/HEAD only.
